@@ -9,7 +9,6 @@ venv/
 # Dataset files
 data/raw/*
 data/processed/*
-!data/processed/feature_engineered_data.csv
 !data/processed/random_forest_model.pkl
 
 # macOS files
